@@ -9,12 +9,20 @@
 	</div><!-- #content -->
 
 	<?php
-    // Get selected footer layout from customizer
-    $footer_layout = get_theme_mod('himalayanmart_footer_layout', '4-column');
+	// Get selected footer layout from customizer
+	$layout = get_theme_mod('himalayanmart_footer_layout', 'layout-1');
 
-    // Load the appropriate footer layout template
-    get_template_part('template-parts/footer/footer', $footer_layout);
-    ?>
+	// Page-specific override
+	if (is_singular()) {
+		$override = get_post_meta(get_the_ID(), '_hm_footer_layout_override', true);
+		if (!empty($override)) {
+			$layout = $override;
+		}
+	}
+
+	// Load the appropriate footer layout template
+	get_template_part('template-parts/footer/footer', $layout);
+	?>
 
 </div><!-- #page -->
 

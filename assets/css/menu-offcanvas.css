@@ -1,0 +1,71 @@
+.hm-offcanvas {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: none;
+}
+
+.hm-offcanvas.is-open { display: block; }
+
+.hm-offcanvas__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.55);
+}
+
+.hm-offcanvas__panel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: min(92vw, 360px);
+  height: 100%;
+  background: #0b1220;
+  color: rgba(255,255,255,.92);
+  border-right: 1px solid rgba(255,255,255,.10);
+  box-shadow: 0 20px 60px rgba(0,0,0,.55);
+  display: flex;
+  flex-direction: column;
+}
+
+.hm-offcanvas__header {
+  padding: 16px;
+  border-bottom: 1px solid rgba(255,255,255,.10);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hm-offcanvas__close {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.06);
+  color: rgba(255,255,255,.92);
+  cursor: pointer;
+}
+
+.hm-offcanvas__body { padding: 16px; overflow: auto; }
+
+.hm-mobile-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.hm-mobile-menu li a {
+  display: flex;
+  padding: 12px 12px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: 700;
+  color: rgba(255,255,255,.92);
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.10);
+}
+
+.hm-mobile-menu li a:hover {
+  background: rgba(255,255,255,.10);
+}
