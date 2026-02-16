@@ -18,11 +18,11 @@ define( 'HIMALAYANMART_URI', get_template_directory_uri() );
 require_once HIMALAYANMART_DIR . '/inc/setup.php';
 require_once HIMALAYANMART_DIR . '/inc/enqueue.php';
 require_once HIMALAYANMART_DIR . '/inc/helpers.php';
-require_once HIMALAYANMART_DIR . '/inc/hooks.php';
-require_once HIMALAYANMART_DIR . '/inc/security.php';
-require_once HIMALAYANMART_DIR . '/inc/performance.php';
-require_once HIMALAYANMART_DIR . '/inc/widgets.php';
-require_once HIMALAYANMART_DIR . '/inc/admin-login.php';
+// require_once HIMALAYANMART_DIR . '/inc/hooks.php';
+// require_once HIMALAYANMART_DIR . '/inc/security.php';
+// require_once HIMALAYANMART_DIR . '/inc/performance.php';
+// require_once HIMALAYANMART_DIR . '/inc/widgets.php';
+// require_once HIMALAYANMART_DIR . '/inc/admin-login.php';
 
 // Disable block-based widget editor - use classic widgets screen
 // This allows adding unlimited widgets without restrictions
@@ -33,21 +33,21 @@ require_once HIMALAYANMART_DIR . '/inc/homestay/loader.php';
 
 // Load WooCommerce support if active
 if ( class_exists( 'WooCommerce' ) ) {
-    require_once HIMALAYANMART_DIR . '/inc/woocommerce.php';
+    // require_once HIMALAYANMART_DIR . '/inc/woocommerce.php';
 }
 
 // Load Customizer & Layout features
 require_once HIMALAYANMART_DIR . '/inc/customizer/header-footer.php';
-require_once HIMALAYANMART_DIR . '/inc/customizer/woocommerce.php';
-require_once HIMALAYANMART_DIR . '/inc/customizer/blog.php';
-require_once HIMALAYANMART_DIR . '/inc/customizer/homestay.php';
-require_once HIMALAYANMART_DIR . '/inc/customizer/global-styling.php';
+// require_once HIMALAYANMART_DIR . '/inc/customizer/woocommerce.php';
+// require_once HIMALAYANMART_DIR . '/inc/customizer/blog.php';
+// require_once HIMALAYANMART_DIR . '/inc/customizer/homestay.php';
+// require_once HIMALAYANMART_DIR . '/inc/customizer/global-styling.php';
 require_once HIMALAYANMART_DIR . '/inc/metaboxes/header-footer-override.php';
 
 // Product FAQ & Benefits
 if ( class_exists( 'WooCommerce' ) ) {
-    require_once HIMALAYANMART_DIR . '/inc/product-faq.php';
-    require_once HIMALAYANMART_DIR . '/inc/product-benefits.php';
+    // require_once HIMALAYANMART_DIR . '/inc/product-faq.php';
+    // require_once HIMALAYANMART_DIR . '/inc/product-benefits.php';
 }
 
 
@@ -60,5 +60,3 @@ add_action('init', function() {
         exit;
     }
 });
-
-

@@ -22,10 +22,18 @@
 	<a class="skip-link screen-reader-text" href="#primary"><?php esc_html_e( 'Skip to content', 'himalayanmart' ); ?></a>
 
 	<div id="content" class="site-content">
-	    <?php
-        // Get selected header layout from customizer
-        $header_layout = get_theme_mod('himalayanmart_header_layout', '3-tier');
+		<?php
+		// Get selected header layout from customizer
+		$layout = get_theme_mod('himalayanmart_header_layout', 'layout-1');
 
-        // Load the appropriate header layout template
-        get_template_part('template-parts/header/header', $header_layout);
-        ?>
+		// Page-specific override
+		if (is_singular()) {
+			$override = get_post_meta(get_the_ID(), '_hm_header_layout_override', true);
+			if (!empty($override)) {
+				$layout = $override;
+			}
+		}
+
+		// Load the appropriate header layout template
+		get_template_part('template-parts/header/header', $layout);
+		?>
